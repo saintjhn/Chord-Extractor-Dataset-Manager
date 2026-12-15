@@ -1,5 +1,6 @@
 # Chord Extractor Dataset Manager 1.1.0
 
+[Descargar Windows x64](downloads/DatasetManager-1.1-Win64.zip) · [SHA256](downloads/SHA256.txt)
 Aplicación local independiente para Windows 10 y 11 x64. Descomprime el ZIP y abre ChordDatasetManager.exe. Binario sin firma digital. No requiere instalación, Python, GPU, DAW, modelo ni conexión. Utiliza CPU y procesa una carpeta cada vez. Para evitar sincronizaciones externas elige un destino fuera de OneDrive, Dropbox o Git.
 
 ## Inicio
